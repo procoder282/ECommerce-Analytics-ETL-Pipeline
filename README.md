@@ -1,15 +1,3 @@
-# SpaceX Mission Analytics Pipeline
+E-Commerce Analytics ETL Pipeline
 
-A production-style ETL pipeline that extracts data from the SpaceX API, transforms it, stores it in SQLite, and generates analytics dashboards.
-
-## Tech Stack
-
-- Python
-- Pandas
-- SQLite
-- Power BI
-- Git
-
-## Status
-
-🚧 Project under development.
+A production-style ETL pipeline that extracts product, user, and cart data from the DummyJSON API, transforms it, stores it in SQLite, and generates business analytics dashboards.
